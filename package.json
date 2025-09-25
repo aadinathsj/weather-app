@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "weather-app",
   "version": "1.0.0",
   "description": "A futuristic weather application using National Weather Service API",
@@ -10,7 +10,7 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
-  "homepage": "https://yourusername.github.io/weather-app",
+  "homepage": "https://aadinathsj.github.io/weather-app",
   "keywords": [
     "weather",
     "react",
@@ -29,11 +29,11 @@
     "@babel/preset-react": "^7.22.0",
     "babel-loader": "^9.1.0",
     "css-loader": "^6.8.0",
+    "gh-pages": "^6.3.0",
     "html-webpack-plugin": "^5.5.0",
     "style-loader": "^3.3.0",
     "webpack": "^5.88.0",
     "webpack-cli": "^5.1.0",
-    "webpack-dev-server": "^4.15.0",
-    "gh-pages": "^6.0.0"
+    "webpack-dev-server": "^5.2.2"
   }
 }
